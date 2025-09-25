@@ -1,0 +1,1 @@
+Architecture: high-level diagram and components
